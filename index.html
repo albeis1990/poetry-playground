@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ea">
+  <meta name="description" content="Read short poems, play with sounds and words, and write a poem of your own in an illustrated playground for Grade 4.">
+  <title>Poetry Playground</title>
+  <link rel="icon" href="./assets/park-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-shell header-inner">
+      <a class="wordmark" href="#home"><span class="park-mark" aria-hidden="true">✿</span> Poetry Playground</a>
+      <nav class="header-nav" aria-label="Poetry Playground">
+        <a href="#read" class="nav-link read-link">Read</a>
+        <a href="#play" class="nav-link play-link">Play</a>
+        <a href="#write" class="nav-link write-link">Write</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="site-shell site-main">
+    <section id="home" data-screen="home" aria-labelledby="home-heading">
+      <div class="hero">
+        <div class="hero-copy">
+          <h1 id="home-heading" tabindex="-1">Big ideas.<br><em>Little lines.</em></h1>
+          <p>Read a poem, play with words, and discover what happens when you write a few lines of your own.</p>
+          <a href="#read" class="button">Read your first poem</a>
+        </div>
+        <div class="hero-picture">
+          <img src="./assets/poetry-park.jpg" width="1450" height="966" alt="A fox rests beside an open notebook near a little bridge in a flower-filled park." fetchpriority="high">
+        </div>
+      </div>
+
+      <section class="park-stops" aria-labelledby="stops-heading">
+        <div class="stops-heading">
+          <h2 id="stops-heading">Explore the park</h2>
+          <p>Follow the path or start at any stop.</p>
+        </div>
+        <div class="stop-grid">
+          <a class="stop-card stop-read" href="#read">
+            <span class="stop-art" aria-hidden="true"></span>
+            <h3>Read</h3>
+            <p>Spot the tiny choices that make a poem come to life.</p>
+            <span class="stop-action">Open the Reading Nook</span>
+          </a>
+          <a class="stop-card stop-play" href="#play">
+            <span class="stop-art" aria-hidden="true"></span>
+            <h3>Play</h3>
+            <p>Match rhymes, try sensory words, and move line breaks.</p>
+            <span class="stop-action">Visit the Word Grove</span>
+          </a>
+          <a class="stop-card stop-write" href="#write">
+            <span class="stop-art" aria-hidden="true"></span>
+            <h3>Write</h3>
+            <p>Make a poem of your own and take it with you.</p>
+            <span class="stop-action">Enter the Writing Studio</span>
+          </a>
+        </div>
+      </section>
+    </section>
+
+    <section id="read" data-screen="read" class="activity-screen read-screen" aria-labelledby="read-heading" hidden>
+      <div class="screen-heading">
+        <a class="park-return" href="#home">Poetry Playground</a>
+        <h1 id="read-heading" tabindex="-1">Reading Nook</h1>
+        <p>Choose a poem and read it aloud. See what you notice.</p>
+      </div>
+      <div id="reading-root"></div>
+    </section>
+
+    <section id="play" data-screen="play" class="activity-screen play-screen" aria-labelledby="play-heading" hidden>
+      <div class="screen-heading">
+        <a class="park-return" href="#home">Poetry Playground</a>
+        <h1 id="play-heading" tabindex="-1">Word Grove</h1>
+        <p>Play with the sound, feel, and shape of words.</p>
+      </div>
+      <div id="play-root"></div>
+    </section>
+
+    <section id="write" data-screen="write" class="activity-screen write-screen" aria-labelledby="write-heading" hidden>
+      <div class="screen-heading">
+        <a class="park-return" href="#home">Poetry Playground</a>
+        <h1 id="write-heading" tabindex="-1">Writing Studio</h1>
+        <p>Try a few lines, read them back, and change what you like.</p>
+      </div>
+      <div id="studio-root"></div>
+    </section>
+    <noscript><p class="noscript">Turn on JavaScript to open poems, games, and the writing studio.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-shell footer-inner">
+      <a href="#home"><span aria-hidden="true">✿</span> Poetry Playground</a>
+      <a href="#home">Back to the park</a>
+    </div>
+  </footer>
+</body>
+</html>
